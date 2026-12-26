@@ -1,4 +1,4 @@
-<img width="3780" height="1890" alt="Portada" src="https://github.com/user-attachments/assets/99bde92b-2ce3-40af-b752-f5eec681ca31" />
+![Imagen](assets/Cover.png
 
 Material 3 Expressive an Obsidian 1.13+ theme inspired by **Material 3 Expressive** (Android 16/17), designed for a unified experience across **Desktop, Tablet, and Mobile**.
 
@@ -11,7 +11,7 @@ Designed to offer a fluid experience with rounded shapes, expressive typography,
 - **Dynamic Colors (Material You):** Generates complete tonal palettes (surfaces, containers, accents) from your chosen Obsidian accent color—harmonizing the interface, callouts, highlights, Graph View, and Canvas.
 - **Adaptive Light & Dark Modes:** Balanced Light and Dark designs that adapt seamlessly to your chosen accent color, giving you a wide variety of personalized color combinations.
   
-  <img width="3780" height="1890" alt="Modo oscuro" src="https://github.com/user-attachments/assets/a66822b1-f02e-4d2c-a992-a2a2e0d83a30" />
+
 
 - **Expressive Typography:** Clean hierarchy from note title to headings and body text using Google Sans Flex / Roboto Flex, while respecting your custom font choices.
 - **Grouped Lists & Native Feel:** Android 16/17 style grouped cards for settings and floating menus across Desktop, Tablet, and Mobile.
