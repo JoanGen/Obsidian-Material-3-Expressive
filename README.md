@@ -1,4 +1,4 @@
-![Imagen](assets/Cover.png
+![Imagen](assets/Cover.png)
 
 Material 3 Expressive an Obsidian 1.13+ theme inspired by **Material 3 Expressive** (Android 16/17), designed for a unified experience across **Desktop, Tablet, and Mobile**.
 
