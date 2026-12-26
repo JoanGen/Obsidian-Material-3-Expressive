@@ -85,6 +85,7 @@ Replace the space inside `- [ ]` with any of these symbols to give tasks a disti
 | `- [>]` | Scheduled / Forwarded |
 | `- [i]` | Info |
 | `- [*]` | Starred / Favorite |
+
 ![Imagen](assets/Task-States.png)
 
 ### Highlights, Embeds & Custom Fonts
