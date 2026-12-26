@@ -40,6 +40,7 @@ Use the four built-in Material 3 callout roles to create clean, icon-free cards 
 > [!m3-surface] Surface Card
 > Clean neutral card that blends gently with your page.
 ```
+![Imagen](assets/Material-You-Callouts.png)
 
 ### Responsive Cards
 Wrap a standard bulleted list inside `> [!m3-cards]` to turn each item into a responsive card—ideal for vault homepages, project hubs, and quick links. Cards arrange into multiple columns on desktop/tablet and stack neatly on mobile.
@@ -53,6 +54,7 @@ Wrap a standard bulleted list inside `> [!m3-cards]` to turn each item into a re
 > - **🎯 Weekly Goals**
 >   Review your top priorities at a glance.
 ```
+![Imagen](assets/Responsive-Cards.png)
 
 ### Multi-Column Bento Grid
 Nest two or more callouts inside `> [!m3-grid]` to display them side by side in equal-height columns. You can mix `m3-*` roles with any standard Obsidian callout (`[!note]`, `[!tip]`, `[!warning]`, etc.), and columns automatically stack on phones.
@@ -68,6 +70,7 @@ Nest two or more callouts inside `> [!m3-grid]` to display them side by side in 
 > > [!m3-tertiary] Ideas
 > > Add two, three, or more columns as needed.
 ```
+![Imagen](assets/Bento-Grid.png)
 
 ### Task States (Alternate Checkboxes)
 Replace the space inside `- [ ]` with any of these symbols to give tasks a distinct visual state:
@@ -82,6 +85,7 @@ Replace the space inside `- [ ]` with any of these symbols to give tasks a disti
 | `- [>]` | Scheduled / Forwarded |
 | `- [i]` | Info |
 | `- [*]` | Starred / Favorite |
+![Imagen](assets/Task-States.png)
 
 ### Highlights, Embeds & Custom Fonts
 - **Dynamic Highlights:** Standard `==highlighted text==` adapts automatically to your accent's complementary tone.
