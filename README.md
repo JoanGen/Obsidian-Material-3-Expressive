@@ -28,12 +28,6 @@ Designed to offer a fluid experience with rounded shapes, expressive typography,
 2. Place the extracted folder into your Obsidian vault at: `.obsidian/themes/`
 3. Open Obsidian > Settings > Appearance > Themes and select **Material Color** (or Material 3 Expressive).
 
-## Supported Plugins
-
-This theme includes native design support for community plugins perfectly integrated with the Material 3 aesthetic:
-
-- **[Notebook Navigator](https://github.com/johansan/notebook-navigator)**
-- **[Highlightr](https://github.com/chetachiezikeuzor/Highlightr-Plugin)**
 
 ## 🐹 Fuel the Hamster 
 **Love the theme?** You can support its development by buying me a **sunflower seed** 🌻. Your appreciation allows me to dedicate more time to polishing details and adding features.
@@ -44,8 +38,6 @@ This theme includes native design support for community plugins perfectly integr
 
 ## Development Note
 > [!IMPORTANT]
-> **Version Status v1.0.0**
->
 > Material-3-Expressive is currently in an active optimization phase. Although the Android 16-inspired visual base is mostly functional and stable, the project is under continuous refinement.
 
 ## Disclaimer & License
