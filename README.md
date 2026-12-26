@@ -10,7 +10,7 @@ Designed to offer a fluid experience with rounded shapes, expressive typography,
 
 - **Dynamic Colors (Material You):** Generates complete tonal palettes (surfaces, containers, accents) from your chosen Obsidian accent color—harmonizing the interface, callouts, highlights, Graph View, and Canvas.
 - **Adaptive Light & Dark Modes:** Balanced Light and Dark designs that adapt seamlessly to your chosen accent color, giving you a wide variety of personalized color combinations.
-![Imagen](Dark-Modes.png)
+![Imagen](assets/Dark-Modes.png)
 - **Expressive Typography:** Clean hierarchy from note title to headings and body text using Google Sans Flex / Roboto Flex, while respecting your custom font choices.
 - **Grouped Lists & Native Feel:** Android 16/17 style grouped cards for settings and floating menus across Desktop, Tablet, and Mobile.
 - **Adaptive Callouts & Built-In Layouts:** Semantic callouts with circular tonal badges, clean tonal role cards (`[!m3-primary]`, `[!m3-secondary]`, `[!m3-tertiary]`, `[!m3-surface]`), plus responsive `[!m3-cards]` and `[!m3-grid]` blocks.
